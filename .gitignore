@@ -1,0 +1,33 @@
+# === Dữ liệu audio (nặng — không đẩy lên GitHub) ===
+audio/
+train_data/
+val_data/
+wavs_22k/
+data/
+models/
+*.wav
+*.zip
+
+# === Checkpoint / model nhị phân ===
+*.pth
+*.nemo
+*.ckpt
+
+# === File sinh ra tự động (tái tạo bằng prepare_dataset.py) ===
+train_manifest.json
+val_manifest.json
+
+# === Excel nguồn (nặng, là dữ liệu thô) ===
+*.xlsx
+
+# === Python ===
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# === Hệ điều hành / editor ===
+.DS_Store
+Thumbs.db
+.vscode/

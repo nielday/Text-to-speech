@@ -1,0 +1,53 @@
+DANH SACH CAC FILE BI THIEU
+==================================================
+Tong so file mong doi: 1100
+So file hien co: 1070
+So file bi thieu: 30
+Ty le hoan thanh: 97.3%
+
+DANH SACH CHI TIET CAC FILE BI THIEU:
+--------------------------------------------------
+ 1. audio225-Bich.wav
+ 2. audio343-Bich.wav
+ 3. audio420-Bich.wav
+ 4. audio445-Bich.wav
+ 5. audio517-Bich.wav
+ 6. audio684-Bich.wav
+ 7. audio685-Bich.wav
+ 8. audio686-Bich.wav
+ 9. audio687-Bich.wav
+10. audio688-Bich.wav
+11. audio689-Bich.wav
+12. audio690-Bich.wav
+13. audio691-Bich.wav
+14. audio692-Bich.wav
+15. audio693-Bich.wav
+16. audio694-Bich.wav
+17. audio695-Bich.wav
+18. audio696-Bich.wav
+19. audio697-Bich.wav
+20. audio698-Bich.wav
+21. audio699-Bich.wav
+22. audio700-Bich.wav
+23. audio716-Bich.wav
+24. audio717-Bich.wav
+25. audio718-Bich.wav
+26. audio719-Bich.wav
+27. audio814-Bich.wav
+28. audio925-Bich.wav
+29. audio972-Bich.wav
+30. audio1029-Bich.wav
+
+THONG KE THEO KHOANG:
+------------------------------
+- 225
+- 343
+- 420
+- 445
+- 517
+- 684-700
+- 716-719
+- 814
+- 925
+- 972
+- 1029
